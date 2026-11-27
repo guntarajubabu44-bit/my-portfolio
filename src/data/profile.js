@@ -1,0 +1,20 @@
+export const profile = {
+  name: 'Gunta Raju Babu',
+  firstName: 'Raju',
+  role: 'MERN Stack Developer',
+  secondaryRole: 'AI/ML learner',
+  program: 'AAROHAN AI Fellowship 2026',
+  batch: 'Batch 2026',
+  location: 'Andhra Pradesh, India',
+  github: 'https://github.com/guntarajubabu44-bit',
+  email: '{{TODO: add email address}}',
+  linkedin: '{{TODO: add LinkedIn profile URL}}',
+  resume: '{{TODO: add resume link}}',
+  intro: 'I’m a fresher building my foundation in full-stack web development and exploring the possibilities of AI and machine learning.',
+  aboutBio: [
+    'I’m a fresher passionate about full-stack development and curious about how AI can be applied in useful ways.',
+    'I’m learning by working through projects and building a stronger understanding of how web applications fit together.',
+    'I’m part of the AAROHAN AI Fellowship 2026 (Batch 2026), where I’m continuing to explore AI.',
+    'I’m early in my developer journey and focused on growing through consistent practice.',
+  ],
+}
